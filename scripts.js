@@ -59,3 +59,28 @@ document.querySelectorAll('.btn-cta').forEach(button => {
         }, 300); // Remove clicked class after animation
     });
 });
+
+// Stripe Checkout setup
+const stripe = Stripe('pk_test_TYooMQauvdEDq54NiTphI7jx'); // Replace with your public key
+const elements = stripe.elements();
+const cardElement = elements.create('card');
+cardElement.mount('#card-element');
+
+const form = document.getElementById('payment-form');
+
+form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+
+    const { error, paymentMethod } = await stripe.createPaymentMethod({
+        type: 'card',
+        card: cardElement,
+    });
+
+    if (error) {
+        console.error('[error]', error);
+    } else {
+        console.log('[PaymentMethod]', paymentMethod);
+        // Here you would typically send the payment method to your server
+        alert('Pago procesado exitosamente!');
+    }
+});

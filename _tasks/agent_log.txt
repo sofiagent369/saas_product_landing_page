@@ -20,3 +20,5 @@
 [2026-06-24 11:49:01] [IN_PROGRESS] task_005: Implementar interactividad en la pricing table
 [2026-06-24 11:52:38] [COMPLETED] task_005: Implementar interactividad en la pricing table
 [2026-06-24 11:52:41] [IN_PROGRESS] task_006: Implementar animaciones en los CTA buttons
+[2026-06-24 11:58:24] [COMPLETED] task_006: Implementar animaciones en los CTA buttons
+[2026-06-24 11:58:27] [IN_PROGRESS] task_007: Integrar Stripe checkout mockup
