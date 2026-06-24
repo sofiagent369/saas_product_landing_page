@@ -1,3 +1,15 @@
+/* Custom Properties for Theming */
+:root {
+    --primary-color: #6200ea;
+    --secondary-color: #f9a825;
+    --background-light: #ffffff;
+    --background-dark: #121212;
+    --text-light: #ffffff;
+    --text-dark: #333333;
+    --border-radius: 8px;
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
 /* Reset some basic styles */
 * {
     margin: 0;
@@ -6,82 +18,101 @@
 }
 
 body {
-    font-family: 'Arial', sans-serif;
+    font-family: 'Inter', sans-serif;
     line-height: 1.6;
+    background-color: var(--background-light);
+    color: var(--text-dark);
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .container {
     width: 80%;
     margin: 0 auto;
     max-width: 1200px;
+    padding: 2rem;
+}
+
+/* Dark Mode */
+body[data-theme="dark"] {
+    background-color: var(--background-dark);
+    color: var(--text-light);
 }
 
 /* Header */
 header {
-    background-color: #333;
-    color: #fff;
-    padding: 1rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 0;
+    background-color: transparent;
 }
 
 header .logo {
-    height: 50px;
+    height: 40px;
 }
 
 nav ul {
     list-style: none;
     display: flex;
-    justify-content: center;
-    align-items: center;
 }
 
 nav li {
-    margin: 0 1rem;
+    margin-left: 2rem;
 }
 
 nav a {
-    color: #fff;
+    color: inherit;
     text-decoration: none;
     font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--primary-color);
 }
 
 .btn-cta {
-    background-color: #6200ea;
-    padding: 0.5rem 1rem;
-    border-radius: 5px;
+    background-color: var(--primary-color);
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    color: var(--text-light);
     transition: background-color 0.3s ease;
 }
 
 .btn-cta:hover {
-    background-color: #5a00e4;
+    background-color: #4a90e2;
 }
 
 /* Hero Section */
 #hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 8rem 0;
     text-align: center;
-    background-image: url('hero-bg.jpg');
-    background-size: cover;
-    padding: 5rem 0;
-    color: #fff;
+    background-image: linear-gradient(135deg, #f9a825, #6200ea);
+    color: var(--text-light);
 }
 
 #hero h1 {
-    font-size: 3rem;
+    font-size: 3.5rem;
     margin-bottom: 1rem;
 }
 
 #hero p {
-    font-size: 1.2rem;
+    font-size: 1.5rem;
     margin-bottom: 2rem;
 }
 
 .cta-buttons .btn {
     display: inline-block;
     padding: 0.75rem 1.5rem;
-    border-radius: 5px;
+    border-radius: var(--border-radius);
     text-decoration: none;
-    color: #fff;
-    transition: background-color 0.3s ease;
-    margin-right: 1rem;
+    color: var(--text-light);
+    transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
 .btn-primary {
@@ -89,7 +120,8 @@ nav a {
 }
 
 .btn-primary:hover {
-    background-color: #5a00e4;
+    background-color: #4a90e2;
+    transform: scale(1.05);
 }
 
 .btn-secondary {
@@ -97,35 +129,47 @@ nav a {
 }
 
 .btn-secondary:hover {
-    background-color: #f7931d;
+    background-color: #e77d1c;
+    transform: scale(1.05);
 }
 
 /* Pricing Table */
 #pricing {
     padding: 4rem 0;
+    background-color: var(--background-light);
 }
 
 .pricing-table {
-    display: flex;
-    justify-content: space-around;
+    display: grid;
+    gap: 2rem;
+    justify-content: center;
 }
 
 .pricing-card {
-    background-color: #fff;
-    border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: var(--background-dark);
+    color: var(--text-light);
+    border-radius: var(--border-radius);
+    box-shadow: var(--box-shadow);
     text-align: center;
     padding: 2rem;
-    width: 30%;
+    width: 100%;
+    max-width: 400px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
 
 .pricing-card h3 {
     margin-bottom: 1rem;
+    font-size: 1.5rem;
 }
 
 .pricing-card p span {
     font-size: 2rem;
-    color: #6200ea;
+    color: var(--primary-color);
 }
 
 .pricing-card ul {
@@ -135,12 +179,13 @@ nav a {
 
 .pricing-card li {
     margin: 0.5rem 0;
+    font-size: 1rem;
 }
 
 /* Feature Comparison */
 #features {
     padding: 4rem 0;
-    background-color: #f9f9f9;
+    background-color: var(--background-light);
 }
 
 #features table {
@@ -150,18 +195,25 @@ nav a {
 }
 
 #features th, #features td {
-    padding: 1rem;
+    padding: 1.5rem;
     text-align: center;
     border-bottom: 1px solid #ddd;
+    transition: background-color 0.3s ease;
 }
 
 #features th {
+    background-color: var(--background-light);
+}
+
+#features tr:hover th,
+#features tr:hover td {
     background-color: #f4f4f4;
 }
 
 /* FAQ Accordion */
 #faq {
     padding: 4rem 0;
+    background-color: var(--background-light);
 }
 
 .faq-accordion .faq-item {
@@ -171,17 +223,32 @@ nav a {
 
 .faq-question {
     width: 100%;
-    background-color: #f9f9f9;
+    background-color: var(--background-dark);
+    color: var(--text-light);
     border: none;
-    padding: 1rem;
+    padding: 1.5rem;
     font-weight: bold;
     text-align: left;
     cursor: pointer;
     outline: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.faq-question:hover {
+    background-color: #4a90e2;
+    transform: scale(1.05);
 }
 
 .faq-answer {
     display: none;
     padding: 1rem;
-    background-color: #fff;
+    background-color: var(--background-light);
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+    overflow: hidden;
+}
+
+.faq-item.active .faq-answer {
+    display: block;
+    max-height: 200px; /* Adjust based on content */
+    opacity: 1;
 }

@@ -12,3 +12,5 @@
 [2026-06-24 11:14:22] [IN_PROGRESS] task_001: Análisis del proyecto
 [2026-06-24 11:26:42] [COMPLETED] task_001: Análisis del proyecto
 [2026-06-24 11:26:44] [IN_PROGRESS] task_002: Crear estructura HTML básica
+[2026-06-24 11:35:55] [COMPLETED] task_002: Crear estructura HTML básica
+[2026-06-24 11:35:57] [IN_PROGRESS] task_003: Estilizar la landing page

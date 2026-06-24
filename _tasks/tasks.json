@@ -19,23 +19,27 @@
       "title": "Crear estructura HTML básica",
       "description": "Generar index.html con secciones principales: hero, pricing table, FAQ accordion, feature comparison y CTA buttons.",
       "assigned_to": "frontend_expert",
-      "status": "in_progress",
+      "status": "completed",
       "priority": 2,
       "dependencies": [
         "task_001"
       ],
-      "output_files": [],
-      "output_summary": "",
+      "output_files": [
+        "index.html",
+        "styles.css",
+        "scripts.js"
+      ],
+      "output_summary": "He creado el archivo `index.html` con la estructura básica de la landing page, incluyendo las secciones principales: hero, pricing table, FAQ accordion, feature comparison y CTA buttons. | Archivos: index.html, styles.css, scripts.js",
       "created_at": "2026-06-24T11:14:21.767664",
       "started_at": "2026-06-24T11:26:44.624639",
-      "completed_at": null
+      "completed_at": "2026-06-24T11:35:55.318338"
     },
     {
       "id": "task_003",
       "title": "Estilizar la landing page",
       "description": "Desarrollar styles.css con diseño moderno: layout responsivo, colores corporativos, tipografía adecuada, estilo para FAQ accordion y pricing table.",
       "assigned_to": "ui_expert",
-      "status": "pending",
+      "status": "in_progress",
       "priority": 3,
       "dependencies": [
         "task_002"
@@ -43,7 +47,7 @@
       "output_files": [],
       "output_summary": "",
       "created_at": "2026-06-24T11:14:21.783807",
-      "started_at": null,
+      "started_at": "2026-06-24T11:35:57.597314",
       "completed_at": null
     },
     {
@@ -174,5 +178,5 @@
       "completed_at": null
     }
   ],
-  "updated_at": "2026-06-24T11:26:46.512927"
+  "updated_at": "2026-06-24T11:35:57.597314"
 }
