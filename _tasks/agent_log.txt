@@ -14,3 +14,5 @@
 [2026-06-24 11:26:44] [IN_PROGRESS] task_002: Crear estructura HTML básica
 [2026-06-24 11:35:55] [COMPLETED] task_002: Crear estructura HTML básica
 [2026-06-24 11:35:57] [IN_PROGRESS] task_003: Estilizar la landing page
+[2026-06-24 11:45:36] [COMPLETED] task_003: Estilizar la landing page
+[2026-06-24 11:45:39] [IN_PROGRESS] task_004: Implementar interactividad en el FAQ accordion
