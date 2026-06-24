@@ -1,0 +1,178 @@
+{
+  "tasks": [
+    {
+      "id": "task_001",
+      "title": "Análisis del proyecto",
+      "description": "Definir las características clave de la landing page: layout, interactividad, estilo visual, integración con Stripe. Crear wireframes básicos.",
+      "assigned_to": "domain_expert",
+      "status": "completed",
+      "priority": 1,
+      "dependencies": [],
+      "output_files": [],
+      "output_summary": "### Análisis del Proyecto: Landing Page SaaS para Gestión de Proyectos\n\n#### **1. Características Clave**\n\n- **Layout**:\n  - **Header**: Logo, nombre del producto y menú principal.\n  - **Hero Section**: Título principal, subtexto breve, imagen ilustrativa y botones CTA (Call to Action).\n  - **Pricin",
+      "created_at": "2026-06-24T11:14:21.767664",
+      "started_at": "2026-06-24T11:14:22.427198",
+      "completed_at": "2026-06-24T11:26:42.304491"
+    },
+    {
+      "id": "task_002",
+      "title": "Crear estructura HTML básica",
+      "description": "Generar index.html con secciones principales: hero, pricing table, FAQ accordion, feature comparison y CTA buttons.",
+      "assigned_to": "frontend_expert",
+      "status": "in_progress",
+      "priority": 2,
+      "dependencies": [
+        "task_001"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T11:14:21.767664",
+      "started_at": "2026-06-24T11:26:44.624639",
+      "completed_at": null
+    },
+    {
+      "id": "task_003",
+      "title": "Estilizar la landing page",
+      "description": "Desarrollar styles.css con diseño moderno: layout responsivo, colores corporativos, tipografía adecuada, estilo para FAQ accordion y pricing table.",
+      "assigned_to": "ui_expert",
+      "status": "pending",
+      "priority": 3,
+      "dependencies": [
+        "task_002"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T11:14:21.783807",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_004",
+      "title": "Implementar interactividad en el FAQ accordion",
+      "description": "Desarrollar script.js para añadir funcionalidad al FAQ accordion: expandir/colapsar secciones con animación suave.",
+      "assigned_to": "frontend_expert",
+      "status": "pending",
+      "priority": 4,
+      "dependencies": [
+        "task_002",
+        "task_003"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T11:14:21.794082",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_005",
+      "title": "Implementar interactividad en la pricing table",
+      "description": "Desarrollar script.js para añadir funcionalidad a la pricing table: resaltar plan seleccionado, mostrar detalles adicionales al pasar el ratón.",
+      "assigned_to": "frontend_expert",
+      "status": "pending",
+      "priority": 4,
+      "dependencies": [
+        "task_002",
+        "task_003"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T11:14:21.801490",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_006",
+      "title": "Implementar animaciones en los CTA buttons",
+      "description": "Desarrollar script.js para añadir efectos de animación a los CTA buttons: hover, focus y click.",
+      "assigned_to": "frontend_expert",
+      "status": "pending",
+      "priority": 5,
+      "dependencies": [
+        "task_002",
+        "task_003"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T11:14:21.801490",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_007",
+      "title": "Integrar Stripe checkout mockup",
+      "description": "Desarrollar script.js y HTML adicional para simular la integración con Stripe checkout: formulario de pago, validaciones básicas.",
+      "assigned_to": "tools_api_agent",
+      "status": "pending",
+      "priority": 6,
+      "dependencies": [
+        "task_002",
+        "task_003"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T11:14:21.815571",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_008",
+      "title": "Optimizar imágenes y recursos",
+      "description": "Comprimir e optimizar imágenes para mejorar el rendimiento de la landing page. Asegurar que todos los recursos estén correctamente enlazados.",
+      "assigned_to": "frontend_expert",
+      "status": "pending",
+      "priority": 7,
+      "dependencies": [
+        "task_002",
+        "task_003"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T11:14:21.815571",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_009",
+      "title": "Pruebas de usabilidad y corrección de errores",
+      "description": "Realizar pruebas de usabilidad en diferentes navegadores y dispositivos. Corregir cualquier error o problema identificado.",
+      "assigned_to": "action_agent",
+      "status": "pending",
+      "priority": 8,
+      "dependencies": [
+        "task_004",
+        "task_005",
+        "task_006",
+        "task_007"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T11:14:21.831248",
+      "started_at": null,
+      "completed_at": null
+    },
+    {
+      "id": "task_010",
+      "title": "Documentación final y README.md",
+      "description": "Crear README.md con descripción del proyecto, capturas de pantalla, instrucciones de uso y detalles técnicos.",
+      "assigned_to": "writer_agent",
+      "status": "pending",
+      "priority": 9,
+      "dependencies": [
+        "task_001",
+        "task_002",
+        "task_003",
+        "task_004",
+        "task_005",
+        "task_006",
+        "task_007",
+        "task_008"
+      ],
+      "output_files": [],
+      "output_summary": "",
+      "created_at": "2026-06-24T11:14:21.831248",
+      "started_at": null,
+      "completed_at": null
+    }
+  ],
+  "updated_at": "2026-06-24T11:26:46.512927"
+}

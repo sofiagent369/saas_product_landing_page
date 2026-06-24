@@ -1,0 +1,114 @@
+{
+  "project_name": "saas_product_landing_page",
+  "description": "Landing page de producto SaaS para gestión de proyectos con pricing table interactiva, FAQ accordion, feature comparison, CTA buttons animados y integración con Stripe checkout (mockup)",
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "tasks": [
+    {
+      "title": "Análisis del proyecto",
+      "description": "Definir las características clave de la landing page: layout, interactividad, estilo visual, integración con Stripe. Crear wireframes básicos.",
+      "assigned_to": "domain_expert",
+      "dependencies": [],
+      "priority": 1
+    },
+    {
+      "title": "Crear estructura HTML básica",
+      "description": "Generar index.html con secciones principales: hero, pricing table, FAQ accordion, feature comparison y CTA buttons.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [
+        "task_001"
+      ],
+      "priority": 2
+    },
+    {
+      "title": "Estilizar la landing page",
+      "description": "Desarrollar styles.css con diseño moderno: layout responsivo, colores corporativos, tipografía adecuada, estilo para FAQ accordion y pricing table.",
+      "assigned_to": "ui_expert",
+      "dependencies": [
+        "task_002"
+      ],
+      "priority": 3
+    },
+    {
+      "title": "Implementar interactividad en el FAQ accordion",
+      "description": "Desarrollar script.js para añadir funcionalidad al FAQ accordion: expandir/colapsar secciones con animación suave.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [
+        "task_002",
+        "task_003"
+      ],
+      "priority": 4
+    },
+    {
+      "title": "Implementar interactividad en la pricing table",
+      "description": "Desarrollar script.js para añadir funcionalidad a la pricing table: resaltar plan seleccionado, mostrar detalles adicionales al pasar el ratón.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [
+        "task_002",
+        "task_003"
+      ],
+      "priority": 4
+    },
+    {
+      "title": "Implementar animaciones en los CTA buttons",
+      "description": "Desarrollar script.js para añadir efectos de animación a los CTA buttons: hover, focus y click.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [
+        "task_002",
+        "task_003"
+      ],
+      "priority": 5
+    },
+    {
+      "title": "Integrar Stripe checkout mockup",
+      "description": "Desarrollar script.js y HTML adicional para simular la integración con Stripe checkout: formulario de pago, validaciones básicas.",
+      "assigned_to": "tools_api_agent",
+      "dependencies": [
+        "task_002",
+        "task_003"
+      ],
+      "priority": 6
+    },
+    {
+      "title": "Optimizar imágenes y recursos",
+      "description": "Comprimir e optimizar imágenes para mejorar el rendimiento de la landing page. Asegurar que todos los recursos estén correctamente enlazados.",
+      "assigned_to": "frontend_expert",
+      "dependencies": [
+        "task_002",
+        "task_003"
+      ],
+      "priority": 7
+    },
+    {
+      "title": "Pruebas de usabilidad y corrección de errores",
+      "description": "Realizar pruebas de usabilidad en diferentes navegadores y dispositivos. Corregir cualquier error o problema identificado.",
+      "assigned_to": "action_agent",
+      "dependencies": [
+        "task_004",
+        "task_005",
+        "task_006",
+        "task_007"
+      ],
+      "priority": 8
+    },
+    {
+      "title": "Documentación final y README.md",
+      "description": "Crear README.md con descripción del proyecto, capturas de pantalla, instrucciones de uso y detalles técnicos.",
+      "assigned_to": "writer_agent",
+      "dependencies": [
+        "task_001",
+        "task_002",
+        "task_003",
+        "task_004",
+        "task_005",
+        "task_006",
+        "task_007",
+        "task_008"
+      ],
+      "priority": 9
+    }
+  ]
+}

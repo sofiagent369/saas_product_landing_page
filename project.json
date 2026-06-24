@@ -1,0 +1,16 @@
+{
+  "name": "saas_product_landing_page",
+  "display_name": "saas_product_landing_page",
+  "description": "Landing page de producto SaaS para gestión de proyectos con pricing table interactiva, FAQ accordion, feature comparison, CTA buttons animados y integración con Stripe checkout (mockup)",
+  "tech_stack": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+  ],
+  "created_at": "2026-06-24T11:14:21.760548",
+  "created_by": "Bot_Ant Multi-Agent System",
+  "version": "1.0.0",
+  "status": "in_development",
+  "portable": true,
+  "notes": "Este proyecto es portable. Puedes mover la carpeta completa a otro equipo."
+}
