@@ -57,6 +57,26 @@
       "title": "Implementar interactividad en el FAQ accordion",
       "description": "Desarrollar script.js para añadir funcionalidad al FAQ accordion: expandir/colapsar secciones con animación suave.",
       "assigned_to": "frontend_expert",
+      "status": "completed",
+      "priority": 4,
+      "dependencies": [
+        "task_002",
+        "task_003"
+      ],
+      "output_files": [
+        "scripts.js",
+        "styles.css"
+      ],
+      "output_summary": "### Implementar interactividad en el FAQ accordion\n\nPara añadir funcionalidad al FAQ accordion con animación suave, modificaremos el archivo `scripts.js`. La idea principal es agregar una clase \"active\" a cada elemento del FAQ cuando se hace clic en la pregunta para expandir/colapsarlo. Además, util | Archivos: scripts.js, styles.css",
+      "created_at": "2026-06-24T11:14:21.794082",
+      "started_at": "2026-06-24T11:45:39.012985",
+      "completed_at": "2026-06-24T11:48:58.820731"
+    },
+    {
+      "id": "task_005",
+      "title": "Implementar interactividad en la pricing table",
+      "description": "Desarrollar script.js para añadir funcionalidad a la pricing table: resaltar plan seleccionado, mostrar detalles adicionales al pasar el ratón.",
+      "assigned_to": "frontend_expert",
       "status": "in_progress",
       "priority": 4,
       "dependencies": [
@@ -65,25 +85,8 @@
       ],
       "output_files": [],
       "output_summary": "",
-      "created_at": "2026-06-24T11:14:21.794082",
-      "started_at": "2026-06-24T11:45:39.012985",
-      "completed_at": null
-    },
-    {
-      "id": "task_005",
-      "title": "Implementar interactividad en la pricing table",
-      "description": "Desarrollar script.js para añadir funcionalidad a la pricing table: resaltar plan seleccionado, mostrar detalles adicionales al pasar el ratón.",
-      "assigned_to": "frontend_expert",
-      "status": "pending",
-      "priority": 4,
-      "dependencies": [
-        "task_002",
-        "task_003"
-      ],
-      "output_files": [],
-      "output_summary": "",
       "created_at": "2026-06-24T11:14:21.801490",
-      "started_at": null,
+      "started_at": "2026-06-24T11:49:01.157795",
       "completed_at": null
     },
     {
@@ -180,5 +183,5 @@
       "completed_at": null
     }
   ],
-  "updated_at": "2026-06-24T11:45:39.012985"
+  "updated_at": "2026-06-24T11:49:01.157795"
 }

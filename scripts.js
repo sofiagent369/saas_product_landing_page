@@ -14,3 +14,22 @@ document.querySelectorAll('.faq-question').forEach(question => {
         }
     });
 });
+
+// Pricing table interactivity
+document.querySelectorAll('.pricing-card').forEach(card => {
+    card.addEventListener('click', () => {
+        // Remove active class from all cards
+        document.querySelectorAll('.pricing-card').forEach(c => c.classList.remove('active'));
+        
+        // Add active class to the clicked card
+        card.classList.add('active');
+    });
+
+    card.addEventListener('mouseover', () => {
+        card.classList.add('hover');
+    });
+
+    card.addEventListener('mouseout', () => {
+        card.classList.remove('hover');
+    });
+});
