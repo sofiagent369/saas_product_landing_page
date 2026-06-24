@@ -77,24 +77,27 @@
       "title": "Implementar interactividad en la pricing table",
       "description": "Desarrollar script.js para añadir funcionalidad a la pricing table: resaltar plan seleccionado, mostrar detalles adicionales al pasar el ratón.",
       "assigned_to": "frontend_expert",
-      "status": "in_progress",
+      "status": "completed",
       "priority": 4,
       "dependencies": [
         "task_002",
         "task_003"
       ],
-      "output_files": [],
-      "output_summary": "",
+      "output_files": [
+        "scripts.js",
+        "styles.css"
+      ],
+      "output_summary": "### Implementar interactividad en la pricing table\n\nPara añadir funcionalidad a la pricing table, vamos a realizar lo siguiente:\n\n1. **Resaltar el plan seleccionado**: Al hacer clic en un plan, se resaltará ese plan y desresaltarán los demás.\n2. **Mostrar detalles adicionales al pasar el ratón**: Se | Archivos: scripts.js, styles.css",
       "created_at": "2026-06-24T11:14:21.801490",
       "started_at": "2026-06-24T11:49:01.157795",
-      "completed_at": null
+      "completed_at": "2026-06-24T11:52:38.776809"
     },
     {
       "id": "task_006",
       "title": "Implementar animaciones en los CTA buttons",
       "description": "Desarrollar script.js para añadir efectos de animación a los CTA buttons: hover, focus y click.",
       "assigned_to": "frontend_expert",
-      "status": "pending",
+      "status": "in_progress",
       "priority": 5,
       "dependencies": [
         "task_002",
@@ -103,7 +106,7 @@
       "output_files": [],
       "output_summary": "",
       "created_at": "2026-06-24T11:14:21.801490",
-      "started_at": null,
+      "started_at": "2026-06-24T11:52:41.114791",
       "completed_at": null
     },
     {
@@ -183,5 +186,5 @@
       "completed_at": null
     }
   ],
-  "updated_at": "2026-06-24T11:49:01.157795"
+  "updated_at": "2026-06-24T11:52:41.114791"
 }

@@ -33,3 +33,29 @@
 .pricing-card.hover {
     background-color: #f0f0f0;
 }
+
+/* CTA buttons animation */
+.btn-cta {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    padding: 1rem 2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    color: white;
+}
+
+.btn-cta:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 9px rgba(0, 0, 0, 0.2);
+}
+
+.btn-cta:focus {
+    outline: none;
+    background-color: #4a90e2; /* Darker blue */
+}
+
+.btn-cta.clicked {
+    transform: scale(0.98);
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}

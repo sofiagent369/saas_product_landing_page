@@ -33,3 +33,29 @@ document.querySelectorAll('.pricing-card').forEach(card => {
         card.classList.remove('hover');
     });
 });
+
+// CTA buttons animation
+document.querySelectorAll('.btn-cta').forEach(button => {
+    button.addEventListener('mouseenter', () => {
+        button.classList.add('hover');
+    });
+
+    button.addEventListener('mouseleave', () => {
+        button.classList.remove('hover');
+    });
+
+    button.addEventListener('focus', () => {
+        button.classList.add('focus');
+    });
+
+    button.addEventListener('blur', () => {
+        button.classList.remove('focus');
+    });
+
+    button.addEventListener('click', () => {
+        button.classList.add('clicked');
+        setTimeout(() => {
+            button.classList.remove('clicked');
+        }, 300); // Remove clicked class after animation
+    });
+});
